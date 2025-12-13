@@ -1,0 +1,7 @@
+{
+  "name": "ChronicCare Analyzer",
+  "description": "AI-powered medical note digitizer and health pattern analyzer using Gemini Vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
